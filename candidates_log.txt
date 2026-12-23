@@ -1,0 +1,31 @@
+Muestreados: 87 | por marco: {'A': 70, 'B': 17}
+Decisión: {'I': 41, 'X': 36, 'Y': 4, 'A': 3, 'D': 3}
+Motivos de exclusión: {'otro campo': 10, 'control de locomoción': 8, 'diseño de vehículo': 7, 'biomecánica': 4, 'revisión': 2, 'optimización de trayectoria sin cálculo de transitabilidad': 1, 'simulación cinemática': 1, 'informe sin DOI ni texto accesible': 1, 'vehículo sumergido': 1, 'documentación duplicada': 1}
+Incluidos: 41 | con abstract: 30 | sin abstract: 11 | dudosos: 3
+Codificados: 30 {'M1': 17, 'M2': 15, 'M3': 13, 'M4': 8, 'ruta': 7} | entorno: {'off-road': 21, 'planetary': 4, 'unclear': 4, 'farmland': 1} | vista: {'ground': 19, 'unclear': 11}
+Años: {2016: 2, 2017: 1, 2018: 1, 2019: 1, 2020: 1, 2021: 2, 2022: 5, 2023: 4, 2024: 4, 2025: 9}
+
+=== Qué pasaría (provisional): aéreos E3 frente a terrestres originales + candidatos codificados
+       método              terrestres       aéreo   terrestre  dif      IC90     p  margen_eq_a10
+   Apariencia           21 originales 27/42 (64%) 13/21 (62%)    2 -17 a +23 1.000             19
+   Apariencia              candidatos 27/42 (64%) 17/30 (57%)    8 -11 a +26 0.625             22
+   Apariencia originales + candidatos 27/42 (64%) 30/51 (59%)    5 -11 a +21 0.671             18
+    Geometría           21 originales 28/42 (67%) 14/21 (67%)    0 -19 a +21 1.000             16
+    Geometría              candidatos 28/42 (67%) 15/30 (50%)   17  -2 a +35 0.223             31
+    Geometría originales + candidatos 28/42 (67%) 29/51 (57%)   10  -7 a +25 0.395             22
+Propioceptivo           21 originales  8/42 (19%)  3/21 (14%)    5 -14 a +19 0.738             16
+Propioceptivo              candidatos  8/42 (19%) 13/30 (43%)  -24  -41 a -6 0.036             38
+Propioceptivo originales + candidatos  8/42 (19%) 16/51 (31%)  -12  -26 a +3 0.235             23
+Incertidumbre           21 originales 10/42 (24%)  4/21 (19%)    5 -15 a +21 0.757             17
+Incertidumbre              candidatos 10/42 (24%)  8/30 (27%)   -3 -20 a +14 0.790             16
+Incertidumbre originales + candidatos 10/42 (24%) 12/51 (24%)    0 -14 a +15 1.000             12
+
+=== Terrestres originales frente a candidatos
+  M1: 13/21 v 17/30  p=0.778
+  M2: 14/21 v 15/30  p=0.266
+  M3: 3/21 v 13/30  p=0.035
+  M4: 4/21 v 8/30  p=0.739
+
+M1-M2 en candidatos: {'n': 30, 'a11': 8, 'a10': 9, 'a01': 7, 'a00': 6, 'phi': -0.067, 'fisher_p': 1.0, 'chi2_p': 0.713, 'emin': 6.5}
+M1-M2 en terrestres originales + candidatos: -0.17 0.2659 n= 51
+M1-M2 en los 63 + candidatos: -0.31 0.00413 n= 93 [28, 29, 29, 7]

@@ -1,0 +1,385 @@
+=== Tamaño de grupos por escenario
+  E0 Notebook actual: n=63, aéreos=44, terrestres=19, terreno={'off': 29, 'out': 22, 'uns': 9, 'none': 3}
+  E1 Fig. 5 (Hoja 3): n=63, aéreos=42, terrestres=21, terreno={'off': 29, 'out': 22, 'uns': 9, 'none': 3}
+  E2 Tabla 7: n=63, aéreos=42, terrestres=21, terreno={'off': 29, 'out': 22, 'uns': 9, 'none': 3}
+  E3 Correcciones A: n=63, aéreos=42, terrestres=21, terreno={'off': 33, 'out': 20, 'uns': 7, 'none': 3}
+  E4 A + altura: n=63, aéreos=37, terrestres=26, terreno={'off': 33, 'out': 20, 'uns': 7, 'none': 3}
+  E5 A + B: n=63, aéreos=39, terrestres=24, terreno={'off': 34, 'out': 20, 'uns': 7, 'none': 2}
+  E6 A + B + altura: n=63, aéreos=34, terrestres=29, terreno={'off': 34, 'out': 20, 'uns': 7, 'none': 2}
+  E7 A, sin exclusiones dudosas: n=56, aéreos=35, terrestres=21, terreno={'off': 32, 'out': 16, 'uns': 6, 'none': 2}
+  E8 A, una fila por línea: n=52, aéreos=31, terrestres=21, terreno={'off': 30, 'out': 16, 'uns': 5, 'none': 1}
+  E9 A + B, sin exclusiones, una fila por línea: n=47, aéreos=23, terrestres=24, terreno={'off': 30, 'out': 14, 'uns': 2, 'none': 1}
+
+=== Comparación aéreo/terrestre por escenario (dif en puntos; p de Fisher)
+
+-- E0 Notebook actual
+resultado
+M1        24/44 v 13/19 d=-14 p=0.406
+M2         31/44 v 13/19 d=+2 p=1.000
+M3          9/44 v 2/19 d=+10 p=0.480
+M4           7/44 v 3/19 d=+0 p=1.000
+k2          20/44 v 9/19 d=-2 p=1.000
+M1yM2       14/44 v 7/19 d=-5 p=0.774
+soloM1      10/44 v 6/19 d=-9 p=0.533
+soloM2      17/44 v 6/19 d=+7 p=0.777
+path       28/44 v 8/19 d=+22 p=0.166
+off       18/41 v 11/19 d=-14 p=0.408
+out        17/41 v 5/19 d=+15 p=0.388
+uns          6/41 v 3/19 d=-1 p=1.000
+
+-- E1 Fig. 5 (Hoja 3)
+resultado
+M1        23/42 v 14/21 d=-12 p=0.424
+M2         29/42 v 15/21 d=-2 p=1.000
+M3           8/42 v 3/21 d=+5 p=0.738
+M4           6/42 v 4/21 d=-5 p=0.719
+k2        18/42 v 11/21 d=-10 p=0.594
+M1yM2       13/42 v 8/21 d=-7 p=0.584
+soloM1      10/42 v 6/21 d=-5 p=0.762
+soloM2      16/42 v 7/21 d=+5 p=0.786
+path       27/42 v 9/21 d=+21 p=0.117
+off       17/39 v 12/21 d=-14 p=0.418
+out        16/39 v 6/21 d=+12 p=0.408
+uns          6/39 v 3/21 d=+1 p=1.000
+
+-- E2 Tabla 7
+resultado
+M1        22/42 v 15/21 d=-19 p=0.182
+M2         29/42 v 14/21 d=+2 p=1.000
+M3           8/42 v 3/21 d=+5 p=0.738
+M4           6/42 v 4/21 d=-5 p=0.719
+k2        18/42 v 11/21 d=-10 p=0.594
+M1yM2      12/42 v 8/21 d=-10 p=0.567
+soloM1     10/42 v 7/21 d=-10 p=0.549
+soloM2     17/42 v 6/21 d=+12 p=0.415
+path       28/42 v 8/21 d=+29 p=0.057
+off        18/39 v 11/21 d=-6 p=0.788
+out        16/39 v 6/21 d=+12 p=0.408
+uns          5/39 v 4/21 d=-6 p=0.706
+
+-- E3 Correcciones A
+resultado
+M1         27/42 v 13/21 d=+2 p=1.000
+M2         28/42 v 14/21 d=+0 p=1.000
+M3           8/42 v 3/21 d=+5 p=0.738
+M4          10/42 v 4/21 d=+5 p=0.757
+k2         22/42 v 10/21 d=+5 p=0.793
+M1yM2       13/42 v 7/21 d=-2 p=1.000
+soloM1      14/42 v 6/21 d=+5 p=0.780
+soloM2      15/42 v 7/21 d=+2 p=1.000
+path       27/42 v 9/21 d=+21 p=0.117
+off       17/39 v 16/21 d=-33 p=0.028
+out        17/39 v 3/21 d=+29 p=0.025
+uns          5/39 v 2/21 d=+3 p=1.000
+
+-- E4 A + altura
+resultado
+M1        25/37 v 15/26 d=+10 p=0.440
+M2         25/37 v 17/26 d=+2 p=1.000
+M3           6/37 v 5/26 d=-3 p=0.750
+M4           8/37 v 6/26 d=-1 p=1.000
+k2         19/37 v 13/26 d=+1 p=1.000
+M1yM2       13/37 v 7/26 d=+8 p=0.587
+soloM1      12/37 v 8/26 d=+2 p=1.000
+soloM2     12/37 v 10/26 d=-6 p=0.789
+path      24/37 v 12/26 d=+19 p=0.197
+off       16/35 v 17/25 d=-22 p=0.117
+out        14/35 v 6/25 d=+16 p=0.269
+uns          5/35 v 2/25 d=+6 p=0.688
+
+-- E5 A + B
+resultado
+M1        26/39 v 11/24 d=+21 p=0.121
+M2        27/39 v 19/24 d=-10 p=0.560
+M3           5/39 v 5/24 d=-8 p=0.485
+M4          10/39 v 4/24 d=+9 p=0.538
+k2         20/39 v 14/24 d=-7 p=0.613
+M1yM2       14/39 v 7/24 d=+7 p=0.784
+soloM1     12/39 v 4/24 d=+14 p=0.248
+soloM2    13/39 v 12/24 d=-17 p=0.289
+path      24/39 v 12/24 d=+12 p=0.437
+off       15/38 v 19/23 d=-43 p=0.001
+out        17/38 v 3/23 d=+32 p=0.012
+uns         6/38 v 1/23 d=+11 p=0.238
+
+-- E6 A + B + altura
+resultado
+M1        24/34 v 13/29 d=+26 p=0.045
+M2        23/34 v 23/29 d=-12 p=0.396
+M3          3/34 v 7/29 d=-15 p=0.165
+M4           8/34 v 6/29 d=+3 p=1.000
+k2         17/34 v 17/29 d=-9 p=0.614
+M1yM2      13/34 v 8/29 d=+11 p=0.429
+soloM1     11/34 v 5/29 d=+15 p=0.247
+soloM2    10/34 v 15/29 d=-22 p=0.120
+path      21/34 v 15/29 d=+10 p=0.454
+off       14/34 v 20/27 d=-33 p=0.019
+out        14/34 v 6/27 d=+19 p=0.171
+uns         6/34 v 1/27 d=+14 p=0.121
+
+-- E7 A, sin exclusiones dudosas
+resultado
+M1         21/35 v 13/21 d=-2 p=1.000
+M2        27/35 v 14/21 d=+10 p=0.534
+M3           7/35 v 3/21 d=+6 p=0.727
+M4         10/35 v 4/21 d=+10 p=0.532
+k2        21/35 v 10/21 d=+12 p=0.415
+M1yM2       13/35 v 7/21 d=+4 p=1.000
+soloM1       8/35 v 6/21 d=-6 p=0.752
+soloM2      14/35 v 7/21 d=+7 p=0.777
+path       25/35 v 9/21 d=+29 p=0.049
+off       16/33 v 16/21 d=-28 p=0.052
+out        13/33 v 3/21 d=+25 p=0.068
+uns          4/33 v 2/21 d=+3 p=1.000
+
+-- E8 A, una fila por línea
+resultado
+M1         20/31 v 13/21 d=+3 p=1.000
+M2         22/31 v 14/21 d=+4 p=0.768
+M3           7/31 v 3/21 d=+8 p=0.721
+M4           8/31 v 4/21 d=+7 p=0.741
+k2        18/31 v 10/21 d=+10 p=0.573
+M1yM2       11/31 v 7/21 d=+2 p=1.000
+soloM1       9/31 v 6/21 d=+0 p=1.000
+soloM2      11/31 v 7/21 d=+2 p=1.000
+path       21/31 v 9/21 d=+25 p=0.093
+off       14/30 v 16/21 d=-30 p=0.046
+out        13/30 v 3/21 d=+29 p=0.035
+uns          3/30 v 2/21 d=+0 p=1.000
+
+-- E9 A + B, sin exclusiones, una fila por línea
+resultado
+M1        16/23 v 11/24 d=+24 p=0.142
+M2         18/23 v 19/24 d=-1 p=1.000
+M3           3/23 v 5/24 d=-8 p=0.701
+M4          8/23 v 4/24 d=+18 p=0.193
+k2         15/23 v 14/24 d=+7 p=0.766
+M1yM2      11/23 v 7/24 d=+19 p=0.238
+soloM1       5/23 v 4/24 d=+5 p=0.724
+soloM2     7/23 v 12/24 d=-20 p=0.238
+path      16/23 v 12/24 d=+20 p=0.238
+off       11/23 v 19/23 d=-35 p=0.029
+out        11/23 v 3/23 d=+35 p=0.023
+uns          1/23 v 1/23 d=+0 p=1.000
+
+=== Tratamiento de '-' (Guastella 2019, 2017b) e indoor (Kiran) sobre E0 y E3: asociaciones metodo-entorno, todos
+
+-- todos
+par                                                                  M1-M2           M2-off           M2-out           M1-uns           M1-out           M1-off           M2-uns
+base               variante                                                                                                                                                     
+E0 Notebook actual '-' -> off-road; indoor excluido        -0.34 (p=0.011)  +0.38 (p=0.005)  -0.31 (p=0.021)  +0.25 (p=0.072)  +0.06 (p=0.788)  -0.23 (p=0.120)  -0.12 (p=0.437)
+                   '-' -> outdoor; indoor -> outdoor       -0.34 (p=0.011)  +0.33 (p=0.013)  -0.24 (p=0.091)  +0.25 (p=0.069)  -0.04 (p=0.796)  -0.13 (p=0.318)  -0.13 (p=0.434)
+                   '-' -> outdoor; indoor excluido         -0.34 (p=0.011)  +0.34 (p=0.012)  -0.26 (p=0.051)  +0.25 (p=0.072)  -0.02 (p=1.000)  -0.15 (p=0.302)  -0.12 (p=0.437)
+                   '-' -> unstructured; indoor -> outdoor  -0.34 (p=0.011)  +0.33 (p=0.013)  -0.29 (p=0.026)  +0.13 (p=0.502)  +0.03 (p=1.000)  -0.13 (p=0.318)  -0.06 (p=0.721)
+                   '-' -> unstructured; indoor excluido    -0.34 (p=0.011)  +0.34 (p=0.012)  -0.31 (p=0.021)  +0.12 (p=0.501)  +0.06 (p=0.788)  -0.15 (p=0.302)  -0.06 (p=0.724)
+                   excluidos (n=60)                        -0.34 (p=0.011)  +0.37 (p=0.005)  -0.30 (p=0.042)  +0.24 (p=0.134)  +0.03 (p=1.000)  -0.20 (p=0.184)  -0.12 (p=0.445)
+                   sin dato = 0 (notebook)                 -0.34 (p=0.011)  +0.33 (p=0.013)  -0.32 (p=0.020)  +0.25 (p=0.069)  +0.07 (p=0.602)  -0.13 (p=0.318)  -0.13 (p=0.434)
+E3 Correcciones A  '-' -> off-road; indoor excluido        -0.47 (p=0.000)  +0.20 (p=0.177)  -0.16 (p=0.255)  +0.16 (p=0.405)  +0.08 (p=0.583)  -0.18 (p=0.192)  -0.07 (p=0.680)
+                   '-' -> outdoor; indoor -> outdoor       -0.47 (p=0.000)  +0.13 (p=0.301)  -0.09 (p=0.580)  +0.16 (p=0.407)  -0.04 (p=0.790)  -0.06 (p=0.794)  -0.07 (p=0.677)
+                   '-' -> outdoor; indoor excluido         -0.47 (p=0.000)  +0.15 (p=0.289)  -0.11 (p=0.413)  +0.16 (p=0.405)  -0.01 (p=1.000)  -0.09 (p=0.598)  -0.07 (p=0.680)
+                   '-' -> unstructured; indoor -> outdoor  -0.47 (p=0.000)  +0.13 (p=0.301)  -0.14 (p=0.273)  +0.03 (p=1.000)  +0.05 (p=0.786)  -0.06 (p=0.794)  +0.00 (p=1.000)
+                   '-' -> unstructured; indoor excluido    -0.47 (p=0.000)  +0.15 (p=0.289)  -0.16 (p=0.255)  +0.02 (p=1.000)  +0.08 (p=0.583)  -0.09 (p=0.598)  +0.00 (p=1.000)
+                   excluidos (n=60)                        -0.47 (p=0.000)  +0.18 (p=0.186)  -0.15 (p=0.268)  +0.15 (p=0.407)  +0.05 (p=0.777)  -0.14 (p=0.409)  -0.06 (p=0.687)
+                   sin dato = 0 (notebook)                 -0.47 (p=0.000)  +0.13 (p=0.301)  -0.17 (p=0.252)  +0.16 (p=0.407)  +0.09 (p=0.578)  -0.06 (p=0.794)  -0.07 (p=0.677)
+
+-- aéreos
+par                                                                  M1-M2           M2-off           M2-out           M1-uns           M1-out           M1-off           M2-uns
+base               variante                                                                                                                                                     
+E0 Notebook actual '-' -> off-road; indoor excluido        -0.29 (p=0.096)  +0.31 (p=0.054)  -0.40 (p=0.016)  +0.22 (p=0.205)  +0.14 (p=0.369)  -0.30 (p=0.069)  +0.12 (p=0.649)
+                   '-' -> outdoor; indoor -> outdoor       -0.29 (p=0.096)  +0.23 (p=0.182)  -0.31 (p=0.053)  +0.23 (p=0.198)  +0.01 (p=1.000)  -0.17 (p=0.359)  +0.11 (p=0.652)
+                   '-' -> outdoor; indoor excluido         -0.29 (p=0.096)  +0.25 (p=0.178)  -0.33 (p=0.046)  +0.22 (p=0.205)  +0.04 (p=1.000)  -0.19 (p=0.230)  +0.12 (p=0.649)
+                   '-' -> unstructured; indoor -> outdoor  -0.29 (p=0.096)  +0.23 (p=0.182)  -0.37 (p=0.020)  +0.08 (p=0.710)  +0.11 (p=0.547)  -0.17 (p=0.359)  +0.18 (p=0.402)
+                   '-' -> unstructured; indoor excluido    -0.29 (p=0.096)  +0.25 (p=0.178)  -0.40 (p=0.016)  +0.06 (p=1.000)  +0.14 (p=0.369)  -0.19 (p=0.230)  +0.18 (p=0.400)
+                   excluidos (n=60)                        -0.29 (p=0.096)  +0.29 (p=0.095)  -0.38 (p=0.020)  +0.21 (p=0.373)  +0.11 (p=0.539)  -0.25 (p=0.125)  +0.13 (p=0.645)
+                   sin dato = 0 (notebook)                 -0.29 (p=0.096)  +0.23 (p=0.182)  -0.41 (p=0.015)  +0.23 (p=0.198)  +0.16 (p=0.359)  -0.17 (p=0.359)  +0.11 (p=0.652)
+E3 Correcciones A  '-' -> off-road; indoor excluido        -0.53 (p=0.000)  +0.26 (p=0.186)  -0.33 (p=0.048)  +0.11 (p=0.645)  +0.19 (p=0.321)  -0.26 (p=0.115)  +0.11 (p=0.645)
+                   '-' -> outdoor; indoor -> outdoor       -0.53 (p=0.000)  +0.17 (p=0.331)  -0.24 (p=0.192)  +0.12 (p=0.639)  +0.01 (p=1.000)  -0.09 (p=0.744)  +0.10 (p=0.650)
+                   '-' -> outdoor; indoor excluido         -0.53 (p=0.000)  +0.19 (p=0.321)  -0.26 (p=0.115)  +0.11 (p=0.645)  +0.05 (p=1.000)  -0.12 (p=0.512)  +0.11 (p=0.645)
+                   '-' -> unstructured; indoor -> outdoor  -0.53 (p=0.000)  +0.17 (p=0.331)  -0.31 (p=0.096)  -0.07 (p=0.686)  +0.14 (p=0.517)  -0.09 (p=0.744)  +0.18 (p=0.392)
+                   '-' -> unstructured; indoor excluido    -0.53 (p=0.000)  +0.19 (p=0.321)  -0.33 (p=0.048)  -0.08 (p=0.673)  +0.19 (p=0.321)  -0.12 (p=0.512)  +0.19 (p=0.389)
+                   excluidos (n=60)                        -0.53 (p=0.000)  +0.23 (p=0.193)  -0.31 (p=0.091)  +0.09 (p=1.000)  +0.14 (p=0.494)  -0.20 (p=0.299)  +0.13 (p=0.636)
+                   sin dato = 0 (notebook)                 -0.53 (p=0.000)  +0.17 (p=0.331)  -0.34 (p=0.045)  +0.12 (p=0.639)  +0.21 (p=0.207)  -0.09 (p=0.744)  +0.10 (p=0.650)
+
+=== Fusiones de entorno (E0 y E3, sin dato excluido): geometría y apariencia frente al entorno fusionado; y perspectiva
+              base                                   fusion         var       subconjunto  n    phi  fisher_p   emin    dif    p1    p2
+E0 Notebook actual off-road + unstructured frente a outdoor          M1             todos 60 -0.031     1.000  8.433    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor          M1            aéreos 41 -0.105     0.539  7.049    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor          M1        terrestres 19  0.108     1.000  1.579    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor          M2             todos 60  0.300     0.042  6.967    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor          M2            aéreos 41  0.384     0.020  5.390    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor          M2        terrestres 19  0.108     1.000  1.579    NaN   NaN   NaN
+E0 Notebook actual off-road + unstructured frente a outdoor perspectiva aéreo v terrestre 60 -0.146     0.388    NaN -0.151 0.585 0.737
+E0 Notebook actual unstructured + outdoor frente a off-road          M1             todos 60  0.198     0.184 11.117    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road          M1            aéreos 41  0.253     0.125  7.463    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road          M1        terrestres 19  0.121     1.000  2.526    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road          M2             todos 60 -0.372     0.005  9.183    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road          M2            aéreos 41 -0.286     0.095  5.707    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road          M2        terrestres 19 -0.567     0.041  2.526    NaN   NaN   NaN
+E0 Notebook actual unstructured + outdoor frente a off-road perspectiva aéreo v terrestre 60  0.130     0.408    NaN  0.140 0.561 0.421
+E0 Notebook actual        unstructured solo frente al resto          M1             todos 60  0.235     0.134  3.450    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto          M1            aéreos 41  0.208     0.373  2.488    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto          M1        terrestres 19  0.294     0.517  0.947    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto          M2             todos 60 -0.115     0.445  2.850    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto          M2            aéreos 41  0.134     0.645  1.902    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto          M2        terrestres 19 -0.637     0.021  0.947    NaN   NaN   NaN
+E0 Notebook actual        unstructured solo frente al resto perspectiva aéreo v terrestre 60 -0.015     1.000    NaN -0.012 0.146 0.158
+ E3 Correcciones A off-road + unstructured frente a outdoor          M1             todos 60 -0.050     0.777  6.667    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor          M1            aéreos 39 -0.138     0.494  5.231    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor          M1        terrestres 21  0.240     0.531  1.143    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor          M2             todos 60  0.148     0.268  7.000    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor          M2            aéreos 39  0.312     0.091  6.103    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor          M2        terrestres 21 -0.289     0.521  1.000    NaN   NaN   NaN
+ E3 Correcciones A off-road + unstructured frente a outdoor perspectiva aéreo v terrestre 60 -0.296     0.025    NaN -0.293 0.564 0.857
+ E3 Correcciones A unstructured + outdoor frente a off-road          M1             todos 60  0.142     0.409  9.000    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road          M1            aéreos 39  0.198     0.299  5.231    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road          M1        terrestres 21 -0.022     1.000  1.905    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road          M2             todos 60 -0.179     0.186  9.450    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road          M2            aéreos 39 -0.227     0.193  6.103    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road          M2        terrestres 21 -0.079     1.000  1.667    NaN   NaN   NaN
+ E3 Correcciones A unstructured + outdoor frente a off-road perspectiva aéreo v terrestre 60  0.313     0.028    NaN  0.326 0.564 0.238
+ E3 Correcciones A        unstructured solo frente al resto          M1             todos 60  0.147     0.407  2.333    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto          M1            aéreos 39  0.089     1.000  1.538    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto          M1        terrestres 21  0.255     0.505  0.762    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto          M2             todos 60 -0.060     0.687  2.450    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto          M2            aéreos 39  0.127     0.636  1.795    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto          M2        terrestres 21 -0.459     0.100  0.667    NaN   NaN   NaN
+ E3 Correcciones A        unstructured solo frente al resto perspectiva aéreo v terrestre 60  0.049     1.000    NaN  0.033 0.128 0.095
+
+=== Multiverso: 2^12 combinaciones de perspectiva para [3, 25, 29, 30, 32, 35, 49, 4, 15, 33, 52, 51]
+              base resultado  dif_min  dif_mediana  dif_max  p_min  p_mediana  frac_p_lt_010  frac_p_lt_005  frac_dif_pos  aereos_min  aereos_max
+E0 Notebook actual        M1   -0.215        0.012    0.221  0.115      0.797          0.000          0.000         0.592          32          44
+E0 Notebook actual        M2   -0.175       -0.036    0.119  0.172      1.000          0.000          0.000         0.242          32          44
+E0 Notebook actual        M3   -0.189       -0.009    0.166  0.086      0.741          0.002          0.000         0.483          32          44
+E0 Notebook actual        M4   -0.175       -0.036    0.093  0.084      0.729          0.000          0.000         0.220          32          44
+E0 Notebook actual        k2   -0.264       -0.066    0.138  0.045      0.618          0.001          0.000         0.143          32          44
+E0 Notebook actual     M1yM2   -0.186       -0.011    0.150  0.167      0.790          0.000          0.000         0.335          32          44
+E0 Notebook actual    soloM1   -0.089        0.023    0.119  0.387      1.000          0.000          0.000         0.806          32          44
+E0 Notebook actual    soloM2   -0.230       -0.025    0.186  0.071      0.790          0.000          0.000         0.367          32          44
+E0 Notebook actual      path   -0.009        0.185    0.385  0.004      0.194          0.199          0.071         1.000          32          44
+E0 Notebook actual       off   -0.337       -0.153    0.042  0.018      0.355          0.033          0.006         0.006          32          44
+E0 Notebook actual       out   -0.040        0.141    0.308  0.017      0.398          0.047          0.004         0.996          32          44
+E0 Notebook actual       uns   -0.075        0.012    0.090  0.464      1.000          0.000          0.000         0.581          32          44
+ E3 Correcciones A        M1   -0.096        0.124    0.333  0.009      0.423          0.060          0.013         0.968          32          44
+ E3 Correcciones A        M2   -0.170       -0.022    0.143  0.187      0.790          0.000          0.000         0.244          32          44
+ E3 Correcciones A        M3   -0.204       -0.042    0.111  0.081      0.738          0.009          0.000         0.278          32          44
+ E3 Correcciones A        M4   -0.129        0.037    0.194  0.077      0.762          0.000          0.000         0.710          32          44
+ E3 Correcciones A        k2   -0.148        0.046    0.252  0.070      0.799          0.000          0.000         0.806          32          44
+ E3 Correcciones A     M1yM2   -0.095        0.062    0.205  0.107      0.783          0.000          0.000         0.878          32          44
+ E3 Correcciones A    soloM1   -0.095        0.062    0.205  0.107      0.783          0.000          0.000         0.878          32          44
+ E3 Correcciones A    soloM2   -0.296       -0.084    0.139  0.018      0.592          0.013          0.001         0.122          32          44
+ E3 Correcciones A      path   -0.009        0.185    0.385  0.004      0.194          0.199          0.071         1.000          32          44
+ E3 Correcciones A       off   -0.455       -0.280   -0.095  0.001      0.041          0.726          0.503         0.000          32          44
+ E3 Correcciones A       out    0.047        0.221    0.385  0.002      0.125          0.500          0.210         1.000          32          44
+ E3 Correcciones A       uns    0.017        0.059    0.100  0.424      0.690          0.000          0.000         1.000          32          44
+          E5 A + B        M1   -0.034        0.178    0.380  0.004      0.197          0.196          0.081         0.999          32          44
+          E5 A + B        M2   -0.197       -0.083    0.044  0.095      0.568          0.000          0.000         0.016          32          44
+          E5 A + B        M3   -0.298       -0.135    0.019  0.003      0.176          0.317          0.153         0.002          32          44
+          E5 A + B        M4   -0.129        0.037    0.194  0.077      0.762          0.000          0.000         0.710          32          44
+          E5 A + B        k2   -0.287       -0.100    0.097  0.040      0.454          0.010          0.000         0.033          32          44
+          E5 A + B     M1yM2   -0.116        0.056    0.214  0.107      0.786          0.000          0.000         0.804          32          44
+          E5 A + B    soloM1    0.006        0.123    0.230  0.046      0.376          0.016          0.000         1.000          32          44
+          E5 A + B    soloM2   -0.343       -0.138    0.077  0.009      0.303          0.060          0.020         0.012          32          44
+          E5 A + B      path   -0.009        0.185    0.385  0.004      0.194          0.199          0.071         1.000          32          44
+          E5 A + B       off   -0.524       -0.359   -0.180  0.000      0.009          0.989          0.936         0.000          32          44
+          E5 A + B       out    0.038        0.197    0.352  0.005      0.163          0.414          0.147         1.000          32          44
+          E5 A + B       uns    0.096        0.160    0.212  0.013      0.097          0.500          0.455         1.000          32          44
+
+=== Influencia: cambios de UNA celda que cruzan p=0,10 (Fisher)
+
+-- E0 Notebook actual: 146 cruces; artículos implicados: 50
+   tests significativos de partida: {'asoc[todos]:M1-M2': 0.011, 'asoc[todos]:M1-uns': 0.069, 'asoc[todos]:M2-off': 0.013, 'asoc[todos]:M2-out': 0.02, 'asoc[aéreos]:M1-M2': 0.096, 'asoc[aéreos]:M2-out': 0.015}
+test
+asoc[aéreos]:M1-M2     54
+asoc[todos]:M1-uns     49
+persp:path             24
+asoc[aéreos]:M2-off    12
+asoc[aéreos]:M1-uns     4
+asoc[aéreos]:M1-M3      3
+   cruces en tests de perspectiva:
+ n                     etiqueta celda de a       test  p_antes  p_despues
+ 4             Hosseinpoor 2021   aer  1 0 persp:path    0.166      0.100
+10              Delmerico 2017a   aer  1 0 persp:path    0.166      0.100
+14                Moore C. 2024   aer  1 0 persp:path    0.166      0.100
+20                 Wang N. 2024   aer  0 1 persp:path    0.166      0.092
+21                 Collier 2006   aer  0 1 persp:path    0.166      0.092
+22                  Goulet 2022   aer  0 1 persp:path    0.166      0.092
+27                    Atas 2023   aer  0 1 persp:path    0.166      0.092
+28               Leininger 2024   aer  0 1 persp:path    0.166      0.092
+29                  Wallin 2022   aer  1 0 persp:path    0.166      0.100
+30                    Shan 2018   aer  1 0 persp:path    0.166      0.100
+32                   Li J. 2022   aer  1 0 persp:path    0.166      0.100
+37                 Russell 2022   aer  1 0 persp:path    0.166      0.100
+38                 Wang R. 2023   aer  1 0 persp:path    0.166      0.100
+39                   Ewing 2023   aer  1 0 persp:path    0.166      0.100
+40                    Xiao 2022   aer  1 0 persp:path    0.166      0.100
+41                 Wang Z. 2022   aer  1 0 persp:path    0.166      0.100
+42 'Atas 2023' (cita duplicada)   aer  1 0 persp:path    0.166      0.100
+43       Rodríguez Robles 2024a   aer  1 0 persp:path    0.166      0.100
+45                    Yang 2023   aer  0 1 persp:path    0.166      0.092
+50                    Jian 2022   aer  0 1 persp:path    0.166      0.092
+52                      Du 2018   aer  1 0 persp:path    0.166      0.100
+53                 Chilian 2009   aer  0 1 persp:path    0.166      0.092
+58                Maggiori 2017   aer  1 0 persp:path    0.166      0.100
+59                  Sharma 2022   aer  1 0 persp:path    0.166      0.100
+
+-- E3 Correcciones A: 125 cruces; artículos implicados: 52
+   tests significativos de partida: {'persp:off': np.float64(0.028), 'persp:out': np.float64(0.025), 'asoc[todos]:M1-M2': 0.0, 'asoc[aéreos]:M1-M2': 0.0, 'asoc[aéreos]:M1-M4': 0.068, 'asoc[aéreos]:M2-out': 0.045}
+test
+asoc[aéreos]:M1-M4    84
+persp:path            24
+asoc[todos]:M2-out    11
+asoc[todos]:M1-uns     3
+asoc[aéreos]:M2-M3     3
+   cruces en tests de perspectiva:
+ n                     etiqueta celda de a       test  p_antes  p_despues
+ 4             Hosseinpoor 2021   aer  1 0 persp:path    0.117      0.067
+10              Delmerico 2017a   aer  1 0 persp:path    0.117      0.067
+14                Moore C. 2024   aer  1 0 persp:path    0.117      0.067
+20                 Wang N. 2024   aer  0 1 persp:path    0.117      0.100
+21                 Collier 2006   aer  0 1 persp:path    0.117      0.100
+22                  Goulet 2022   aer  0 1 persp:path    0.117      0.100
+27                    Atas 2023   aer  0 1 persp:path    0.117      0.100
+28               Leininger 2024   aer  0 1 persp:path    0.117      0.100
+29                  Wallin 2022   aer  1 0 persp:path    0.117      0.067
+32                   Li J. 2022   aer  1 0 persp:path    0.117      0.067
+37                 Russell 2022   aer  1 0 persp:path    0.117      0.067
+38                 Wang R. 2023   aer  1 0 persp:path    0.117      0.067
+39                   Ewing 2023   aer  1 0 persp:path    0.117      0.067
+40                    Xiao 2022   aer  1 0 persp:path    0.117      0.067
+41                 Wang Z. 2022   aer  1 0 persp:path    0.117      0.067
+42 'Atas 2023' (cita duplicada)   aer  1 0 persp:path    0.117      0.067
+43       Rodríguez Robles 2024a   aer  1 0 persp:path    0.117      0.067
+45                    Yang 2023   aer  0 1 persp:path    0.117      0.100
+49                    Guan 2022   aer  0 1 persp:path    0.117      0.100
+50                    Jian 2022   aer  0 1 persp:path    0.117      0.100
+52                      Du 2018   aer  1 0 persp:path    0.117      0.067
+53                 Chilian 2009   aer  0 1 persp:path    0.117      0.100
+58                Maggiori 2017   aer  1 0 persp:path    0.117      0.067
+59                  Sharma 2022   aer  1 0 persp:path    0.117      0.067
+
+=== Punto de inflexión por resultado (mínimo de artículos a recodificar, en un solo grupo, para p<0,10)
+              base resultado aereo terrestre  terrestres 0->1  terrestres 1->0  aéreos 0->1  aéreos 1->0
+E0 Notebook actual        M1 24/44     13/19                2              8.0           15          5.0
+E0 Notebook actual        M2 31/44     13/19                5              4.0            8         12.0
+E0 Notebook actual        M3  9/44      2/19                7              2.0            6          9.0
+E0 Notebook actual        M4  7/44      3/19                4              3.0           10          6.0
+E0 Notebook actual        k2 20/44      9/19                5              5.0           11         10.0
+E0 Notebook actual     M1yM2 14/44      7/19                4              6.0           14          7.0
+E0 Notebook actual    soloM1 10/44      6/19                3              6.0           15          5.0
+E0 Notebook actual    soloM2 17/44      6/19                7              3.0            8         12.0
+E0 Notebook actual      path 28/44      8/19                9              1.0            1         20.0
+E0 Notebook actual       off 18/41     11/19                2              8.0           16          4.0
+E0 Notebook actual       out 17/41      5/19                8              2.0            4         14.0
+E0 Notebook actual       uns  6/41      3/19                4              NaN           10          5.0
+ E3 Correcciones A        M1 27/42     13/21                6              5.0            9         12.0
+ E3 Correcciones A        M2 28/42     14/21                5              6.0            9         11.0
+ E3 Correcciones A        M3  8/42      3/21                6              3.0            8          8.0
+ E3 Correcciones A        M4 10/42      4/21                6              3.0            8          8.0
+ E3 Correcciones A        k2 22/42     10/21                7              5.0            8         12.0
+ E3 Correcciones A     M1yM2 13/42      7/21                5              5.0           12          8.0
+ E3 Correcciones A    soloM1 14/42      6/21                7              4.0            9         10.0
+ E3 Correcciones A    soloM2 15/42      7/21                6              5.0           10         10.0
+ E3 Correcciones A      path 27/42      9/21               10              1.0            2         18.0
+ E3 Correcciones A       off 17/39     16/21                1              1.0            1          1.0
+ E3 Correcciones A       out 17/39      3/21                1              1.0            1          1.0
+ E3 Correcciones A       uns  5/39      2/21                5              NaN            8          NaN

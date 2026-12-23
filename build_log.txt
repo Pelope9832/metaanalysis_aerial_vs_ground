@@ -1,0 +1,47 @@
+== Excel binario vs notebook (deben coincidir):
+  b_M1 vs nb_M1: 0 diferencias []
+  b_M2 vs nb_M2: 0 diferencias []
+  b_M3 vs nb_M3: 0 diferencias []
+  b_M4 vs nb_M4: 0 diferencias []
+  b_off vs nb_off: 0 diferencias []
+  b_uns vs nb_uns: 0 diferencias []
+  b_out vs nb_out: 0 diferencias []
+  b_aer vs nb_aer: 0 diferencias []
+== Tabla 7 vs binario:
+  M1_t7 vs b_M1: []
+  M2_t7 vs b_M2: [(32, 'Li J. 2022', '-', 1)]
+  M3_t7 vs b_M3: []
+  M4: []
+  aerial T7 vs binario: [(29, 'Wallin 2022', "'No'", 'No 70 m', 1, 1), (32, 'Li J. 2022', "''", nan, 1, 0)]
+  aerial Hoja3 vs binario: [(3, 'Chavez-Garcia 2018', 'asume elevation map ya dado'), (32, 'Li J. 2022', nan)]
+  aereos: T7 Yes = 42 | Hoja3 = 42 | notebook = 44
+  terreno T7 vs binario: []
+  terreno sin categoria: [(7, 'Guastella 2019', '-'), (9, 'Guastella 2017b', '-'), (51, 'Kiran 2019', 'in-door')]
+== anio T7 vs Excel: []
+== anio referencia vs Tabla 7: [(3, 'Chavez-Garcia 2018', 2018, 2019), (7, 'Guastella 2019', 2019, 2020), (11, 'Delmerico 2017b', 2017, 2019), (21, 'Collier 2006', 2006, 2007), (25, 'Arena 2020', 2020, 2024), (37, 'Russell 2022', 2022, 2023), (47, 'Shaban 2022', 2022, 2021), (60, 'Fritz 2023', 2023, 2022)]
+== celdas crudas no estandar:
+   STS_xl {'Sí': 37, '-': 24, 'No': 2}
+   DEM_xl {'Sí': 40, '-': 18, 'Si': 2, 'No': 1, '??': 1, 'Sí-': 1}
+   prop_xl {'-': 52, 'Sí': 11}
+   GP_xl {'-': 53, 'gauss': 3, 'F-IGNN': 1, 'IGMN': 1, 'MT-GPC': 1, 'Bayesian method': 1, 'BKG': 1, 'GMM': 1, 'ESMF': 1}
+   aerial_xl {'Sí': 29, '-': 19, 'satelital': 3, 'Sí (1 uav 35 m real, 6 uav 60 sim)': 1, 'asume elevation map ya dado': 1, 'Sí uav: 300 m': 1, 'Sí 2 m': 1, 'Sí 30 m': 1, 'No 70 m': 1, 'Sí 400 m': 1, '<vacio>': 1, 'Sí 3m y 5 m': 1, 'Si': 1, 'satelite': 1, 'vehiculo muy alto': 1}
+   terreno_xl {'off-road': 29, 'outdoor': 22, 'unstructured': 9, '-': 2, 'in-door': 1}
+   topic_xl {'autonomous': 28, 'SAR': 15, 'military': 8, 'planetary': 3, 'forestry': 2, 'Agricultura': 1, 'defense': 1, 'fuzzy': 1, 'construcción': 1, '-': 1, 'subterranean': 1, 'agriculture': 1}
+== Fig. 6 (hoja 'Copia de Hoja 4'): atribucion uav/ugv por metodo
+   f6_STS {'aerial': 26, '-': 24, 'ugv': 13}
+   f6_DEM {'aerial': 32, '-': 18, 'ugv': 13}
+   f6_prop {'-': 52, 'aerial': 9, 'ugv': 2}
+   f6_GP {'-': 53, 'aerial': 7, 'ugv': 3}
+== altura anotada:  n                     etiqueta                          aerial_xl                          altura_xl
+ 2                  Miller 2022 Sí (1 uav 35 m real, 6 uav 60 sim)                            35 o 60
+12               Fedorenko 2018                      Sí uav: 300 m                              300.0
+15                   Prágr 2019                             Sí 2 m                                2.0
+26                 Wang R. 2024                            Sí 30 m                               30.0
+29                  Wallin 2022                            No 70 m 70 -> pero la camara esta mas baja
+31                Vandapel 2003                           Sí 400 m                              400.0
+33                   Zhang 2022                        Sí 3m y 5 m                              3 y 5
+40                    Xiao 2022                          satelital                          satelital
+41                 Wang Z. 2022                          satelital                          satelital
+42 'Atas 2023' (cita duplicada)                           satelite                          satelital
+49                    Guan 2022                  vehiculo muy alto                      veh. muy alto
+55                    Rada 2021                          satelital                          satelital

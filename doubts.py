@@ -1,0 +1,78 @@
+"""Dudas de codificacion por articulo.
+Nivel A: el abstract, el titulo o el propio manuscrito contradicen la codificacion actual.
+Nivel B: ambiguo; hace falta el texto completo.
+var: M1, M2, M3, M4, aer (0/1), terr ('off','uns','out','none'), excl (candidato a exclusion), baja (altura < ~5 m).
+"""
+D = [
+ # --- Nivel A ---
+ (4,  "M1", 1, "A", "El abstract describe segmentación semántica (Deeplabv3+) sobre imágenes RGB aéreas; el propio manuscrito (3.2, 4.3) lo trata como dataset de segmentación."),
+ (4,  "M3", 0, "A", "El abstract no usa datos propioceptivos; la clasificación 'por tipo de vehículo' sale de la imagen."),
+ (13, "M1", 1, "A", "Abstract: CNN en ensemble que segmenta transitabilidad sobre imágenes aéreas (tu nota: 'Deeplabv3+'); es apariencia."),
+ (13, "M2", 0, "A", "El abstract no usa elevación ni nube de puntos; el título dice 'image-based'."),
+ (13, "M4", 1, "A", "Título 'Uncertainty-aware'; abstract: ensemble y probabilidades de paso."),
+ (14, "M1", 1, "A", "Tesis del mismo trabajo (URA*), sobre 'aerial imagery'; tu nota: 'CNN: probabilistic map'."),
+ (14, "M2", 0, "A", "Igual que Moore 2023: método basado en imagen."),
+ (14, "M4", 1, "A", "Título 'Uncertainty-aware'."),
+ (16, "M1", 1, "A", "Abstract: estima el coste de transporte a partir de datos 'visuales y geométricos' del escaneo aéreo."),
+ (16, "M2", 1, "A", "Ídem: descriptores geométricos del terreno."),
+ (29, "M1", 0, "A", "Abstract: entrada = mapas locales de elevación y simulación del vehículo; no hay imagen ni semántica."),
+ (29, "terr", "off", "A", "Terreno forestal escaneado por láser; no es 'unstructured' segun la definición del manuscrito (entorno que perdió su estructura)."),
+ (30, "aer", 0, "A", "Abstract: 'sparse lidar scans collected by ground vehicles' (Velodyne en UGV)."),
+ (30, "M4", 1, "A", "Inferencia bayesiana por kernels; tu columna TTA ya dice 'DEM + GP'."),
+ (49, "aer", 0, "A", "Excavadora autonoma con cámara RGB y nube de puntos a bordo; el abstract no menciona plataforma aérea."),
+ (59, "M4", 1, "A", "Abstract: estima la incertidumbre para un planificador 'risk-aware'; tu columna TTA dice 'Bayesian Segnet'."),
+ (46, "terr", "off", "A", "Título y abstract: 'Off-Road Environments' (RELLIS-3D)."),
+ (47, "terr", "off", "A", "Título: 'Off-Road Autonomous Driving'."),
+ (60, "terr", "off", "A", "Título 'Off-road terrain classification'; pistas off-road con camaras a bordo."),
+ (54, "excl", 1, "A", "El abstract trata de planificación de rutas de UAV, no de la transitabilidad de un vehículo terrestre (EC4)."),
+ (51, "excl", 1, "A", "In-door: el manuscrito (2.6) dice haber excluido los estudios indoor."),
+ (15, "M1", 1, "A", "Abstract: combina 'visual features' de la cámara del robot y del escaneo aéreo con el coste medido por señales propioceptivas."),
+ (63, "M1", 0, "A", "Abstract: mide fuerzas de arrollamiento de vegetación con una barra de empuje y células de carga; no hay percepción por imagen."),
+ (63, "M2", 0, "A", "Ídem: no hay modelo geometrico del terreno."),
+ (63, "M3", 1, "A", "Ídem: medida directa de la interacción vehículo-terreno."),
+ # --- Nivel B ---
+ (3,  "aer", 0, "B", "Mapas de elevación de origen no especificado en el abstract ('asume elevation map ya dado'). Fig. 5 lo cuenta como no aéreo; Tabla 7 y notebook, como aéreo."),
+ (15, "M2", 1, "B", "Misma línea que Prágr 2018 (descriptores visuales y geométricos del escaneo aéreo); el abstract de 2019 solo nombra los visuales."),
+ (25, "aer", 0, "B", "Abstract: capacidades del robot evaluadas en simulación dinámica; no menciona vista aérea."),
+ (25, "terr", "uns", "B", "El título dice 'unstructured terrains'; esta codificado como off-road."),
+ (35, "aer", 0, "B", "Robots aéreos y con patas explorando minas y cuevas; no es una vista aérea del terreno para un vehículo terrestre."),
+ (35, "terr", "none", "B", "Entorno subterráneo: no encaja en off-road; se parece más a indoor."),
+ (20, "M1", 0, "B", "Abstract: pendiente, rugosidad y fricción en simulación; no hay apariencia."),
+ (22, "M1", 0, "B", "Abstract: terramecánica, cambio de elevación y dinámica del vehículo; no hay apariencia."),
+ (11, "M3", 0, "B", "El abstract habla de clases de terreno y elevación desde el UAV; no de datos propioceptivos."),
+ (36, "M3", 0, "B", "El abstract no menciona datos propioceptivos."),
+ (46, "M3", 1, "B", "Auto-supervisión a partir de la experiencia de conducción."),
+ (47, "M2", 1, "B", "BEVNet usa LiDAR y razona sobre geometría además de clases semanticas."),
+ (57, "terr", "off", "B", "Campo de cultivo; no es un entorno que haya perdido su estructura."),
+ (57, "M2", 1, "B", "Usa la imagen de profundidad (RGB-D) para medir distancias."),
+ (62, "terr", "off", "B", "Terreno nevado; 'unstructured' no encaja con la definición del manuscrito."),
+ (31, "terr", "off", "B", "LIDAR aéreo sobre terreno con vegetación; revisar si es 'unstructured' u off-road."),
+ (7,  "terr", "uns", "B", "Sin dato ('-'). Mismo grupo y escenario (respuesta a desastres) que Guastella 2017a."),
+ (9,  "terr", "uns", "B", "Sin dato ('-'). El título dice 'for Disaster Response'."),
+ (54, "M1", 0, "B", "El abstract habla de mapas y grafos de transitabilidad para UAV, no de apariencia."),
+ (54, "M2", 1, "B", "Ídem: regiones y estructuras cartografiadas."),
+ (40, "excl", 1, "B", "Segmentación de cobertura en imágenes PolSAR (radar de apertura sintética); no calcula transitabilidad. 'SAR' aqui no es Search and Rescue."),
+ (41, "excl", 1, "B", "Dataset de segmentación PolSAR; idem."),
+ (58, "excl", 1, "B", "Benchmark de etiquetado de edificios en imagen aérea; no calcula transitabilidad."),
+ (42, "excl", 1, "B", "Articulo sin identificar (cita duplicada de Atas 2023). Si es 'Revision del Estado del Arte...' seria una revisión (EC2)."),
+ (43, "excl", 1, "B", "Resumen de congreso sobre extracción de elementos cartográficos; revisar si calcula transitabilidad."),
+ # --- Altura baja (criterio de altura: perspectiva terrestre aunque la plataforma sea un dron) ---
+ (4,  "baja", 1, "A", "El manuscrito (3.2) dice que el dron vuela a 2 m con 45 grados: 'ground-level perspective'."),
+ (52, "baja", 1, "A", "El manuscrito (4.1) lo cita como dron entre 1 y 5 m con perspectiva de vehículo terrestre."),
+ (15, "baja", 1, "B", "Tu Excel anota '2 m'."),
+ (33, "baja", 1, "B", "Tu Excel anota '3 m y 5 m'."),
+ (51, "baja", 1, "B", "Microdron en interior."),
+]
+
+# Lineas de investigacion con varios articulos del mismo grupo y el mismo sistema (pseudo-replicacion)
+CLUSTERS = {
+ "Guastella (UAV survey -> UGV)": [6, 7, 8, 9],
+ "Delmerico (air-ground)": [10, 11],
+ "Moore (URA*)": [13, 14],
+ "Prágr (CoT desde escaneo aéreo)": [15, 16],
+ "Braga Borges (imagen aérea)": [17, 18],
+ "Miller/Cladera (ASOOM)": [1, 2],
+ "Wang R. (aerial-ground risk)": [26, 38],
+ "Xiao/Wang Z. (PolSAR)": [40, 41],
+ "Rodríguez Robles": [42, 43],
+}

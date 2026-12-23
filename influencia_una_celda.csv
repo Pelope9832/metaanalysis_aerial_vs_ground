@@ -1,0 +1,272 @@
+base,n,etiqueta,celda,de,a,test,p_antes,p_despues,efecto
+E0 Notebook actual,3,Chavez-Garcia 2018,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,3,Chavez-Garcia 2018,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,3,Chavez-Garcia 2018,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,4,Hosseinpoor 2021,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,4,Hosseinpoor 2021,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,5,Qiu 2024,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,5,Qiu 2024,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,5,Qiu 2024,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,6,Guastella 2018,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,6,Guastella 2018,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,6,Guastella 2018,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,7,Guastella 2019,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,7,Guastella 2019,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,7,Guastella 2019,terr,none,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,8,Guastella 2017a,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,8,Guastella 2017a,M1,0,1,asoc[aéreos]:M1-uns,0.1976939679719033,0.028931930236524676,pasa a significativo
+E0 Notebook actual,8,Guastella 2017a,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,8,Guastella 2017a,aer,1,0,asoc[aéreos]:M1-uns,0.1976939679719033,0.056235313183696616,pasa a significativo
+E0 Notebook actual,8,Guastella 2017a,terr,uns,off,asoc[aéreos]:M1-uns,0.1976939679719033,0.05341397116779986,pasa a significativo
+E0 Notebook actual,8,Guastella 2017a,terr,uns,out,asoc[aéreos]:M1-uns,0.1976939679719033,0.05341397116779986,pasa a significativo
+E0 Notebook actual,9,Guastella 2017b,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,9,Guastella 2017b,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,9,Guastella 2017b,terr,none,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,10,Delmerico 2017a,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,10,Delmerico 2017a,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,10,Delmerico 2017a,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,10,Delmerico 2017a,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,11,Delmerico 2017b,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,11,Delmerico 2017b,M1,1,0,asoc[aéreos]:M1-M3,0.26069365320641547,0.06419081064571705,pasa a significativo
+E0 Notebook actual,11,Delmerico 2017b,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,11,Delmerico 2017b,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,12,Fedorenko 2018,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,12,Fedorenko 2018,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,12,Fedorenko 2018,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,13,Moore 2023,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,13,Moore 2023,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,13,Moore 2023,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,14,Moore C. 2024,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,14,Moore C. 2024,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,14,Moore C. 2024,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,14,Moore C. 2024,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,15,Prágr 2019,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,16,Prágr 2018,M2,0,1,asoc[aéreos]:M2-off,0.1816526415147187,0.083310981689941,pasa a significativo
+E0 Notebook actual,16,Prágr 2018,aer,1,0,asoc[aéreos]:M2-off,0.1816526415147187,0.08453710428514141,pasa a significativo
+E0 Notebook actual,16,Prágr 2018,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,16,Prágr 2018,terr,off,uns,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,16,Prágr 2018,terr,off,out,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,17,Braga Borges 2019,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,17,Braga Borges 2019,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,18,Braga Borges 2023,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,18,Braga Borges 2023,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,20,Wang N. 2024,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,21,Collier 2006,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,21,Collier 2006,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,22,Goulet 2022,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,25,Arena 2020,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,25,Arena 2020,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,25,Arena 2020,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,26,Wang R. 2024,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,26,Wang R. 2024,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,26,Wang R. 2024,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,27,Atas 2023,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,27,Atas 2023,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,28,Leininger 2024,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,28,Leininger 2024,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,29,Wallin 2022,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,29,Wallin 2022,M1,1,0,asoc[aéreos]:M1-M3,0.26069365320641547,0.06419081064571705,pasa a significativo
+E0 Notebook actual,29,Wallin 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,29,Wallin 2022,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,29,Wallin 2022,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,30,Shan 2018,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,30,Shan 2018,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,30,Shan 2018,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,30,Shan 2018,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,31,Vandapel 2003,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,31,Vandapel 2003,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,31,Vandapel 2003,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,32,Li J. 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,33,Zhang 2022,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,33,Zhang 2022,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,33,Zhang 2022,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,35,Kulkarni 2022,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,35,Kulkarni 2022,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,35,Kulkarni 2022,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,36,Shen 2017,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,36,Shen 2017,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,36,Shen 2017,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,37,Russell 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,38,Wang R. 2023,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,39,Ewing 2023,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,39,Ewing 2023,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,39,Ewing 2023,M2,0,1,asoc[aéreos]:M2-off,0.1816526415147187,0.083310981689941,pasa a significativo
+E0 Notebook actual,39,Ewing 2023,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,39,Ewing 2023,aer,1,0,asoc[aéreos]:M2-off,0.1816526415147187,0.08453710428514141,pasa a significativo
+E0 Notebook actual,39,Ewing 2023,terr,off,uns,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,39,Ewing 2023,terr,off,out,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,40,Xiao 2022,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,40,Xiao 2022,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,40,Xiao 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,41,Wang Z. 2022,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,41,Wang Z. 2022,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,41,Wang Z. 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),M2,0,1,asoc[aéreos]:M2-off,0.1816526415147187,0.083310981689941,pasa a significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),aer,1,0,asoc[aéreos]:M2-off,0.1816526415147187,0.08453710428514141,pasa a significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),terr,off,uns,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,42,'Atas 2023' (cita duplicada),terr,off,out,asoc[aéreos]:M2-off,0.1816526415147187,0.04963403338257803,pasa a significativo
+E0 Notebook actual,43,Rodríguez Robles 2024a,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,43,Rodríguez Robles 2024a,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,43,Rodríguez Robles 2024a,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,44,Li S. 2019,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,45,Yang 2023,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,50,Jian 2022,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,50,Jian 2022,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,51,Kiran 2019,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,51,Kiran 2019,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,51,Kiran 2019,terr,none,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,52,Du 2018,M1,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.10475984249381866,deja de ser significativo
+E0 Notebook actual,52,Du 2018,M2,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19479111702777374,deja de ser significativo
+E0 Notebook actual,52,Du 2018,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,52,Du 2018,terr,out,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,53,Chilian 2009,aer,0,1,persp:path,0.1657496698749404,0.09166317048854172,pasa a significativo
+E0 Notebook actual,53,Chilian 2009,terr,off,uns,asoc[todos]:M1-uns,0.06875346422567606,0.1752892294040082,deja de ser significativo
+E0 Notebook actual,54,Jung 2011,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,54,Jung 2011,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,54,Jung 2011,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,54,Jung 2011,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,54,Jung 2011,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,55,Rada 2021,M1,1,0,asoc[aéreos]:M1-M3,0.26069365320641547,0.06419081064571705,pasa a significativo
+E0 Notebook actual,57,Ji 2024,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,57,Ji 2024,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,57,Ji 2024,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,58,Maggiori 2017,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,58,Maggiori 2017,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,58,Maggiori 2017,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,59,Sharma 2022,M1,1,0,asoc[aéreos]:M1-M2,0.09582538538862984,0.19357552390734467,deja de ser significativo
+E0 Notebook actual,59,Sharma 2022,M2,0,1,asoc[aéreos]:M1-M2,0.09582538538862984,0.17303746061545267,deja de ser significativo
+E0 Notebook actual,59,Sharma 2022,aer,1,0,persp:path,0.1657496698749404,0.09980741415846428,pasa a significativo
+E0 Notebook actual,60,Fritz 2023,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,60,Fritz 2023,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,60,Fritz 2023,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,62,Parker 2021,M1,1,0,asoc[todos]:M1-uns,0.06875346422567606,0.27880997328340223,deja de ser significativo
+E0 Notebook actual,62,Parker 2021,terr,uns,off,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E0 Notebook actual,62,Parker 2021,terr,uns,out,asoc[todos]:M1-uns,0.06875346422567606,0.1253647168295317,deja de ser significativo
+E3 Correcciones A,1,Cladera 2024,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,2,Miller 2022,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,2,Miller 2022,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,2,Miller 2022,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,2,Miller 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,3,Chavez-Garcia 2018,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,3,Chavez-Garcia 2018,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,3,Chavez-Garcia 2018,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,4,Hosseinpoor 2021,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,5,Qiu 2024,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,5,Qiu 2024,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,5,Qiu 2024,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,5,Qiu 2024,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,6,Guastella 2018,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,6,Guastella 2018,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,6,Guastella 2018,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,6,Guastella 2018,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,7,Guastella 2019,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,7,Guastella 2019,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,7,Guastella 2019,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,8,Guastella 2017a,M1,0,1,asoc[todos]:M1-uns,0.40656945829684155,0.08550154468607282,pasa a significativo
+E3 Correcciones A,8,Guastella 2017a,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,8,Guastella 2017a,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,8,Guastella 2017a,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,8,Guastella 2017a,terr,uns,off,asoc[todos]:M1-uns,0.40656945829684155,0.07778712889698791,pasa a significativo
+E3 Correcciones A,8,Guastella 2017a,terr,uns,out,asoc[todos]:M1-uns,0.40656945829684155,0.07778712889698791,pasa a significativo
+E3 Correcciones A,9,Guastella 2017b,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,9,Guastella 2017b,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,9,Guastella 2017b,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,10,Delmerico 2017a,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,12,Fedorenko 2018,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,12,Fedorenko 2018,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,12,Fedorenko 2018,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,13,Moore 2023,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,13,Moore 2023,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,13,Moore 2023,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,14,Moore C. 2024,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,14,Moore C. 2024,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,14,Moore C. 2024,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,14,Moore C. 2024,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,15,Prágr 2019,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,15,Prágr 2019,M2,0,1,asoc[aéreos]:M2-M3,0.2328001942892829,0.042700026268704054,pasa a significativo
+E3 Correcciones A,15,Prágr 2019,M3,1,0,asoc[aéreos]:M2-M3,0.2328001942892829,0.07518301356555529,pasa a significativo
+E3 Correcciones A,15,Prágr 2019,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,15,Prágr 2019,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,15,Prágr 2019,aer,1,0,asoc[aéreos]:M2-M3,0.2328001942892829,0.0765187523852479,pasa a significativo
+E3 Correcciones A,16,Prágr 2018,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,16,Prágr 2018,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,16,Prágr 2018,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,19,Peterson 2018,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,20,Wang N. 2024,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,20,Wang N. 2024,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,21,Collier 2006,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,21,Collier 2006,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,22,Goulet 2022,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,22,Goulet 2022,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,23,Howard 2001,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,24,Sock 2016,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,24,Sock 2016,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,25,Arena 2020,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,25,Arena 2020,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,25,Arena 2020,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,26,Wang R. 2024,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,26,Wang R. 2024,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,26,Wang R. 2024,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,27,Atas 2023,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,27,Atas 2023,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,28,Leininger 2024,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,28,Leininger 2024,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.16569706334900408,deja de ser significativo
+E3 Correcciones A,29,Wallin 2022,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,29,Wallin 2022,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,29,Wallin 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,29,Wallin 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,30,Shan 2018,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.16569706334900408,deja de ser significativo
+E3 Correcciones A,32,Li J. 2022,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,32,Li J. 2022,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,32,Li J. 2022,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,32,Li J. 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,32,Li J. 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,33,Zhang 2022,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,33,Zhang 2022,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,33,Zhang 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,35,Kulkarni 2022,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,35,Kulkarni 2022,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,35,Kulkarni 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,36,Shen 2017,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,36,Shen 2017,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,36,Shen 2017,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,36,Shen 2017,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,37,Russell 2022,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,37,Russell 2022,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,37,Russell 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,37,Russell 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,38,Wang R. 2023,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,38,Wang R. 2023,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,38,Wang R. 2023,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,38,Wang R. 2023,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,39,Ewing 2023,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,40,Xiao 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,41,Wang Z. 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,42,'Atas 2023' (cita duplicada),aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,43,Rodríguez Robles 2024a,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,45,Yang 2023,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,45,Yang 2023,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,46,Xue 2023,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,47,Shaban 2022,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,49,Guan 2022,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,49,Guan 2022,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,50,Jian 2022,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,50,Jian 2022,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.16569706334900408,deja de ser significativo
+E3 Correcciones A,51,Kiran 2019,M1,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1248716813165956,deja de ser significativo
+E3 Correcciones A,51,Kiran 2019,M4,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.273176382321308,deja de ser significativo
+E3 Correcciones A,51,Kiran 2019,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12300621337942941,deja de ser significativo
+E3 Correcciones A,52,Du 2018,M2,1,0,asoc[todos]:M2-out,0.25167505835131315,0.09878148642401945,pasa a significativo
+E3 Correcciones A,52,Du 2018,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,53,Chilian 2009,aer,0,1,persp:path,0.11661744395361118,0.09980741415846428,pasa a significativo
+E3 Correcciones A,57,Ji 2024,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,58,Maggiori 2017,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,59,Sharma 2022,M1,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.26961923790436965,deja de ser significativo
+E3 Correcciones A,59,Sharma 2022,M4,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.12349410499376519,deja de ser significativo
+E3 Correcciones A,59,Sharma 2022,aer,1,0,persp:path,0.11661744395361118,0.06733649232323688,pasa a significativo
+E3 Correcciones A,59,Sharma 2022,aer,1,0,asoc[aéreos]:M1-M4,0.06793185997293827,0.11941239737056394,deja de ser significativo
+E3 Correcciones A,60,Fritz 2023,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,61,Goh 2022,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
+E3 Correcciones A,62,Parker 2021,aer,0,1,asoc[aéreos]:M1-M4,0.06793185997293827,0.1266657342021422,deja de ser significativo
