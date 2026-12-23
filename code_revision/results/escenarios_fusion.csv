@@ -1,0 +1,43 @@
+base,fusion,var,subconjunto,n,phi,fisher_p,emin,dif,p1,p2
+E0 Notebook actual,off-road + unstructured frente a outdoor,M1,todos,60,-0.03082516636680159,1.0,8.433333333333334,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,M1,aéreos,41,-0.1053921568627451,0.5386867526252749,7.048780487804878,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,M1,terrestres,19,0.10826639239215334,1.0,1.5789473684210527,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,M2,todos,60,0.29987723542689126,0.04199817136608737,6.966666666666667,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,M2,aéreos,41,0.3840439625053673,0.01984748924209543,5.390243902439025,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,M2,terrestres,19,0.10826639239215334,1.0,1.5789473684210527,,,
+E0 Notebook actual,off-road + unstructured frente a outdoor,perspectiva,aéreo v terrestre,60,-0.14622113132385609,0.3884221675030135,,-0.1514762516046213,0.5853658536585366,0.7368421052631579
+E0 Notebook actual,unstructured + outdoor frente a off-road,M1,todos,60,0.19778870055642608,0.1843817584098008,11.116666666666667,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,M1,aéreos,41,0.2530481037386396,0.12463991705425277,7.463414634146342,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,M1,terrestres,19,0.1207011373963169,1.0,2.526315789473684,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,M2,todos,60,-0.37163089761362567,0.005438545330718448,9.183333333333334,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,M2,aéreos,41,-0.28593815882752366,0.0954831157156234,5.7073170731707314,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,M2,terrestres,19,-0.5672953457626894,0.04076367389060887,2.526315789473684,,,
+E0 Notebook actual,unstructured + outdoor frente a off-road,perspectiva,aéreo v terrestre,60,0.1302500573629749,0.4075615173123158,,0.13992297817715027,0.5609756097560976,0.42105263157894735
+E0 Notebook actual,unstructured solo frente al resto,M1,todos,60,0.23520481704398008,0.13386731668055216,3.45,,,
+E0 Notebook actual,unstructured solo frente al resto,M1,aéreos,41,0.20839634901307524,0.3725061093482147,2.4878048780487805,,,
+E0 Notebook actual,unstructured solo frente al resto,M1,terrestres,19,0.294174202707276,0.5170278637770898,0.9473684210526315,,,
+E0 Notebook actual,unstructured solo frente al resto,M2,todos,60,-0.11539155320683711,0.44521865880444667,2.85,,,
+E0 Notebook actual,unstructured solo frente al resto,M2,aéreos,41,0.13382627350748452,0.6448149047635569,1.9024390243902438,,,
+E0 Notebook actual,unstructured solo frente al resto,M2,terrestres,19,-0.6373774391990981,0.02063983488132095,0.9473684210526315,,,
+E0 Notebook actual,unstructured solo frente al resto,perspectiva,aéreo v terrestre,60,-0.015051072157413536,1.0,,-0.011553273427471117,0.14634146341463414,0.15789473684210525
+E3 Correcciones A,off-road + unstructured frente a outdoor,M1,todos,60,-0.05,0.7774689790220755,6.666666666666667,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,M1,aéreos,39,-0.13789005066533844,0.49403240838168544,5.230769230769231,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,M1,terrestres,21,0.2401922307076307,0.530827067669173,1.1428571428571428,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,M2,todos,60,0.14824986333222023,0.2675252362623505,7.0,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,M2,aéreos,39,0.31232634594487185,0.0914446148039029,6.102564102564102,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,M2,terrestres,21,-0.28867513459481287,0.5210526315789473,1.0,,,
+E3 Correcciones A,off-road + unstructured frente a outdoor,perspectiva,aéreo v terrestre,60,-0.29649972666444047,0.024832913247227,,-0.293040293040293,0.5641025641025641,0.8571428571428571
+E3 Correcciones A,unstructured + outdoor frente a off-road,M1,todos,60,0.14213381090374028,0.40940912542897817,9.0,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,M1,aéreos,39,0.19821694783142402,0.2994294885284875,5.230769230769231,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,M1,terrestres,21,-0.021926450482675733,1.0,1.9047619047619047,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,M2,todos,60,-0.17910620335162064,0.18565642634980078,9.45,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,M2,aéreos,39,-0.22664389705734064,0.19347100159113506,6.102564102564102,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,M2,terrestres,21,-0.07905694150420949,1.0,1.6666666666666667,,,
+E3 Correcciones A,unstructured + outdoor frente a off-road,perspectiva,aéreo v terrestre,60,0.31255788428027914,0.02835762755635733,,0.326007326007326,0.5641025641025641,0.23809523809523808
+E3 Correcciones A,unstructured solo frente al resto,M1,todos,60,0.14684461964287046,0.4065199038898629,2.3333333333333335,,,
+E3 Correcciones A,unstructured solo frente al resto,M1,aéreos,39,0.08947924869885988,1.0,1.5384615384615385,,,
+E3 Correcciones A,unstructured solo frente al resto,M1,terrestres,21,0.2545139051903111,0.5047619047619047,0.7619047619047619,,,
+E3 Correcciones A,unstructured solo frente al resto,M2,todos,60,-0.05986666068110038,0.6869321502576908,2.45,,,
+E3 Correcciones A,unstructured solo frente al resto,M2,aéreos,39,0.1270876095620721,0.636478583847005,1.794871794871795,,,
+E3 Correcciones A,unstructured solo frente al resto,M2,terrestres,21,-0.45883146774112354,0.10000000000000002,0.6666666666666666,,,
+E3 Correcciones A,unstructured solo frente al resto,perspectiva,aéreo v terrestre,60,0.04898181328453668,1.0,,0.03296703296703296,0.1282051282051282,0.09523809523809523

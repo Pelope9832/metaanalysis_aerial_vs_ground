@@ -1,0 +1,64 @@
+n,etiqueta,M1,M2,M3,M4,aer,terr,path,anio,topic,baja
+1,Cladera 2024,1,1,0,0,1,out,1,2024,SAR,0
+2,Miller 2022,1,1,0,1,1,out,1,2022,SAR,0
+3,Chavez-Garcia 2018,0,1,1,0,1,off,1,2018,autonomous,0
+4,Hosseinpoor 2021,0,0,1,0,1,out,0,2021,SAR,0
+5,Qiu 2024,0,1,0,0,1,out,1,2024,other,0
+6,Guastella 2018,0,1,0,0,1,out,1,2018,SAR,0
+7,Guastella 2019,0,1,0,0,1,none,1,2019,SAR,0
+8,Guastella 2017a,0,1,0,0,1,uns,1,2017,SAR,0
+9,Guastella 2017b,0,1,0,0,1,none,1,2017,SAR,0
+10,Delmerico 2017a,1,1,0,0,1,uns,0,2017,SAR,0
+11,Delmerico 2017b,1,1,1,0,1,uns,1,2017,SAR,0
+12,Fedorenko 2018,0,1,0,0,1,off,1,2018,autonomous,0
+13,Moore 2023,0,1,0,0,1,off,1,2023,autonomous,0
+14,Moore C. 2024,0,1,0,0,1,off,0,2024,autonomous,0
+15,Prágr 2019,0,0,1,1,1,out,1,2019,SAR,0
+16,Prágr 2018,0,0,1,1,1,off,1,2018,SAR,0
+17,Braga Borges 2019,1,0,0,0,1,out,1,2019,autonomous,0
+18,Braga Borges 2023,1,0,0,0,1,out,1,2023,autonomous,0
+19,Peterson 2018,1,1,0,0,1,out,1,2018,autonomous,0
+20,Wang N. 2024,1,1,1,0,0,off,1,2024,autonomous,0
+21,Collier 2006,0,1,0,0,0,out,1,2006,military,0
+22,Goulet 2022,1,1,1,0,0,off,1,2022,autonomous,0
+23,Howard 2001,1,1,0,0,0,off,0,2001,other,0
+24,Sock 2016,1,1,0,0,0,out,0,2016,autonomous,0
+25,Arena 2020,0,1,0,0,1,off,1,2020,autonomous,0
+26,Wang R. 2024,0,1,0,0,1,off,1,2024,autonomous,0
+27,Atas 2023,0,1,0,0,0,out,1,2023,autonomous,0
+28,Leininger 2024,0,1,0,1,0,off,1,2024,autonomous,0
+29,Wallin 2022,1,1,1,0,1,uns,0,2022,other,0
+30,Shan 2018,0,1,0,0,1,off,0,2018,autonomous,0
+31,Vandapel 2003,1,1,0,0,1,uns,1,2003,other,0
+32,Li J. 2022,1,1,0,1,1,out,0,2022,autonomous,0
+33,Zhang 2022,0,1,0,0,1,off,1,2022,SAR,0
+34,Gigante 2023,1,1,0,0,1,off,1,2023,other,0
+35,Kulkarni 2022,0,1,0,0,1,off,1,2022,other,0
+36,Shen 2017,0,1,1,0,1,out,1,2017,SAR,0
+37,Russell 2022,1,1,0,1,1,off,0,2022,other,0
+38,Wang R. 2023,1,1,0,1,1,off,0,2023,other,0
+39,Ewing 2023,1,0,0,0,1,off,0,2023,military,0
+40,Xiao 2022,1,0,0,0,1,out,0,2022,SAR,0
+41,Wang Z. 2022,1,0,0,0,1,out,0,2022,SAR,0
+42,'Atas 2023' (cita duplicada),1,0,0,0,1,off,0,2023,military,0
+43,Rodríguez Robles 2024a,1,0,0,0,1,out,0,2024,military,0
+44,Li S. 2019,0,1,0,0,0,off,0,2019,autonomous,0
+45,Yang 2023,1,1,0,0,0,off,1,2023,other,0
+46,Xue 2023,1,0,0,0,0,out,0,2023,autonomous,0
+47,Shaban 2022,1,0,0,0,0,out,0,2022,autonomous,0
+48,Cai 2023,1,1,0,1,0,off,0,2023,autonomous,0
+49,Guan 2022,1,1,0,0,1,off,1,2022,autonomous,0
+50,Jian 2022,0,1,0,1,0,off,1,2022,autonomous,0
+51,Kiran 2019,0,1,1,0,1,none,1,2019,autonomous,0
+52,Du 2018,0,1,0,1,1,out,0,2018,autonomous,0
+53,Chilian 2009,0,1,0,0,0,off,1,2009,autonomous,0
+54,Jung 2011,1,0,0,0,1,uns,1,2011,military,0
+55,Rada 2021,1,1,1,0,1,off,1,2021,military,0
+56,Martínez Alcántara 2023,1,1,0,0,1,off,1,2023,autonomous,0
+57,Ji 2024,1,0,0,0,0,uns,0,2024,other,0
+58,Maggiori 2017,1,0,0,0,1,out,0,2017,autonomous,0
+59,Sharma 2022,1,0,0,0,1,out,0,2022,autonomous,0
+60,Fritz 2023,1,0,0,0,0,uns,0,2023,military,0
+61,Goh 2022,1,0,0,0,0,off,0,2022,other,0
+62,Parker 2021,1,0,0,0,0,uns,0,2021,military,0
+63,Moore N. 2024,1,1,0,0,0,off,0,2024,military,0

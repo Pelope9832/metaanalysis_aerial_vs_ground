@@ -1,0 +1,25 @@
+base,resultado,aereo,terrestre,terrestres 0->1,terrestres 1->0,aéreos 0->1,aéreos 1->0
+E0 Notebook actual,M1,24/44,13/19,2,8.0,15,5.0
+E0 Notebook actual,M2,31/44,13/19,5,4.0,8,12.0
+E0 Notebook actual,M3,9/44,2/19,7,2.0,6,9.0
+E0 Notebook actual,M4,7/44,3/19,4,3.0,10,6.0
+E0 Notebook actual,k2,20/44,9/19,5,5.0,11,10.0
+E0 Notebook actual,M1yM2,14/44,7/19,4,6.0,14,7.0
+E0 Notebook actual,soloM1,10/44,6/19,3,6.0,15,5.0
+E0 Notebook actual,soloM2,17/44,6/19,7,3.0,8,12.0
+E0 Notebook actual,path,28/44,8/19,9,1.0,1,20.0
+E0 Notebook actual,off,18/41,11/19,2,8.0,16,4.0
+E0 Notebook actual,out,17/41,5/19,8,2.0,4,14.0
+E0 Notebook actual,uns,6/41,3/19,4,,10,5.0
+E3 Correcciones A,M1,27/42,13/21,6,5.0,9,12.0
+E3 Correcciones A,M2,28/42,14/21,5,6.0,9,11.0
+E3 Correcciones A,M3,8/42,3/21,6,3.0,8,8.0
+E3 Correcciones A,M4,10/42,4/21,6,3.0,8,8.0
+E3 Correcciones A,k2,22/42,10/21,7,5.0,8,12.0
+E3 Correcciones A,M1yM2,13/42,7/21,5,5.0,12,8.0
+E3 Correcciones A,soloM1,14/42,6/21,7,4.0,9,10.0
+E3 Correcciones A,soloM2,15/42,7/21,6,5.0,10,10.0
+E3 Correcciones A,path,27/42,9/21,10,1.0,2,18.0
+E3 Correcciones A,off,17/39,16/21,1,1.0,1,1.0
+E3 Correcciones A,out,17/39,3/21,1,1.0,1,1.0
+E3 Correcciones A,uns,5/39,2/21,5,,8,
